@@ -1098,6 +1098,7 @@ html, body {
 .pad-wide.active    { padding: 90px; }
 
 /* ===== Utility: Font Size (slide-level) ===== */
+.size-tiny.active   { font-size: 16px; }
 .size-small.active  { font-size: 20px; }
 .size-normal.active { font-size: 24px; }
 .size-large.active  { font-size: 28px; }
@@ -2178,6 +2179,7 @@ body:hover .colloquium-control,
     .valign-center { justify-content: center; }
     .valign-bottom { justify-content: flex-end; }
 
+    .size-tiny { font-size: 16px; }
     .size-small { font-size: 20px; }
     .size-normal { font-size: 24px; }
     .size-large { font-size: 28px; }
