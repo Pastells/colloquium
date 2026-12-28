@@ -304,7 +304,7 @@ At the slide root, use either `columns:` or `rows:`. For nested layouts, use `ro
 |-----------|--------|
 | `<!-- align: ... -->` | `left`, `center`, `right` |
 | `<!-- valign: ... -->` | `top`, `center`, `bottom` |
-| `<!-- size: ... -->` | `small` (20px), `normal` (24px), `large` (28px) |
+| `<!-- size: ... -->` | `tiny` (16px), `small` (20px), `normal` (24px), `large` (28px) |
 | `<!-- padding: ... -->` | `compact` (30px), `normal` (60px), `wide` (90px) |
 | `<!-- title: ... -->` | `top`, `center`, `hidden` |
 

@@ -201,6 +201,11 @@ class TestParseSlide:
         slide = parse_slide(text)
         assert "size-small" in slide.classes
 
+    def test_size_tiny(self):
+        text = "<!-- size: tiny -->\n## Slide\n\nContent"
+        slide = parse_slide(text)
+        assert "size-tiny" in slide.classes
+
     def test_after_references_directive(self):
         text = "<!-- after: references -->\n## Appendix\n\nExtra material"
         slide = parse_slide(text)
